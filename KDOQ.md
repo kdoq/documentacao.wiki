@@ -1,3 +1,0 @@
-# BEMVINDO A NOSSA WIKI
-
-
