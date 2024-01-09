@@ -1,0 +1,1 @@
+# Sessão para ensinar o lojista a operação básica do KDOQ
