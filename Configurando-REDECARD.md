@@ -2,6 +2,7 @@
 
 2. Clique no Menu **PARA VENDER -> e-commerce**
 <img width="593" alt="image" src="https://github.com/kdoq/documentacao/assets/1946293/c781e951-d714-480d-8797-4165dff1a698">
+
 `Caso essa opção de e-commerce não apareça é necessário entrar em contato via telefone com a redecard`
 
 3. Clique em Chave de Integração
