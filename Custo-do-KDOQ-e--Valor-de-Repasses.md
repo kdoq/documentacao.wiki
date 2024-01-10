@@ -1,4 +1,4 @@
- **MENSALIDADE**: R$ 109,00
+# **KDOQ DELIVERY:  R$ 109,00 (MÊS)**
 
 ## **Vendas online** 
 
@@ -12,3 +12,9 @@
     - Custo de Taxa por transação: R$0,15 + 3.99% do valor final da venda
     - Repasse feito em 30 dias
  
+
+# **KDOQ FIDELIDADE: R$ 109,00 (MÊS)** 
+- Custo cai para R$ 49,00 se for adiquirido junto com o KDOQ Delivery
+
+# **KDOQ ENTREGAS:  R$ 109,00 (MÊS)** 
+- Custo cai para R$ 49,00 se for adiquirido junto com o KDOQ Delivery
