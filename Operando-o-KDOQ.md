@@ -2,6 +2,8 @@
 
 OBS. A Configuração inicial da Loja já deve ter sido realizada pelo time de vendas através do questionário
 
+`Dúvidas sobre o custo com KDOQ acesse o` [link](https://github.com/kdoq/documentacao/wiki/Custo-do-KDOQ-e--Valor-de-Repasses)
+
  **IMPRESSORA**
 * No computador do lojista deve ser realizada a [instalação do QZTray](https://qz.io/download/) e em seguida testar as impressoras da loja.
 * Mostrar para o lojista que existe a opção de impressão exclusiva para cozinha.
