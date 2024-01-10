@@ -1,11 +1,11 @@
 - CPF ou CNPJ do estabelecimento
 - Utiliza Ifood?
-- Terá cupom de desconto?
-- Usará sistema fidelidade?
-- Vai querer monitorar suas entregas?
-- Deseja integrá-lo para ver pedidos?
-- Deseja integrá-lo e importar cardápio?
+  - Deseja integrá-lo para ver pedidos?
+  - Deseja integrá-lo e importar cardápio?
   - Se sim, qual o número do Merchat ID?
+- Vai querer monitorar suas entregas?
+- Usará sistema fidelidade?
+- Terá cupom de desconto?
 - E-mail
 - Possui entregador próprio?
    - Se sim, ele recebe na entrega com maquininha?
