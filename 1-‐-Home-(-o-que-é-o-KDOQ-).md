@@ -14,7 +14,7 @@ Com isso é muito importante ter seu próprio canal de venda, com isso pode se c
 
 Além da vantagem de ter o seu canal próprio de vendas, o KDOQ tem uma série de funcionalidades (veja aqui) mas é importante destacar algumas:
 1. As vendas onlines são feitas diretamente na conta do adiquirente (MASTERCARD, CIELO ou GETNET) do lojista, ou seja, quando você efetuar a venda online, recebera com as mesmas taxas e condições já acordadas para a venda na sua loja física com a maquininha.
-
+2. Entregas das vendas próprias feitas pelo iFood. Com isso você pode atender a mesma área que o iFood atende sem se preocupar em contratar motoqueiros ou contratar outro serviço de entrega
 
 
 
