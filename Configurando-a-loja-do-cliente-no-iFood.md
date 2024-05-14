@@ -7,7 +7,7 @@ O sistema iFood permite dois tipos de conta de aplicativo (centralizado e distri
 
 ## Como adicionar um novo estabelecimento no iFood
 
-Uma vez logado essa tela do painel do desenvoledor do ifood em https://developer.ifood.com.br/pt-BR/sign-in/ seguir os seguintes passos:
+Uma vez logado (ti@kdoque.com.br) essa tela do painel do desenvoledor do ifood em https://developer.ifood.com.br/pt-BR/sign-in/ seguir os seguintes passos:
 
 1. Acesse o menu Meus Apps e clique em KDoQ Delivery
 ![image](https://github.com/kdoq/documentacao/assets/1946293/dac49a8a-417f-48f1-9c20-f27b5e59a7da)
