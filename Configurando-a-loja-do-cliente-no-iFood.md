@@ -12,7 +12,7 @@ Uma vez logado (ti@kdoque.com.br) essa tela do painel do desenvoledor do ifood e
 1. Acesse o menu Meus Apps e clique em KDoQ Delivery
 ![image](https://github.com/kdoq/documentacao/assets/1946293/dac49a8a-417f-48f1-9c20-f27b5e59a7da)
 
-2. Na aba Permissões, clique em Pedir Permissao e localize a loja pelo merchantid ou pelo cnpj
+2. Na aba Permissões, clique em Pedir Autorização e localize a loja pelo merchantid ou pelo cnpj
 ![image](https://github.com/kdoq/documentacao/assets/1946293/426f11e4-b0e8-4a6d-806e-3ecd6b7d109b)
 
 
