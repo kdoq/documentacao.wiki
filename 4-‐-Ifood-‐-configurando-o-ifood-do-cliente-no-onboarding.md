@@ -24,8 +24,8 @@ Uma vez logado (ti@kdoque.com.br) essa tela do painel do desenvoledor do ifood e
 ## Como associar a loja do KDoQ ao iFood
 
 Após associada a loja com sucesso no portal do desenvolvedor do iFood, é necessário associar o código do iFood ao estabelecimento no KDoQ.
+Para isso você precisa se logar como o lojista e entrar na pagina https://app.kdoqdelivery.com.br/#!/dashboards/integracaoifood
 
-![image](https://github.com/kdoq/documentacao/assets/1946293/29084dc1-ec38-4602-9c47-703017284146)
 
 No campo Merchant Id informe o número do cliente id (ex: 123a05f5-82da-449c-bc79-c7093975032e) e clique na opção Salvar.
 
