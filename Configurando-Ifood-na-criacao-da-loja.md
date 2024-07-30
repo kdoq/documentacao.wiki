@@ -7,7 +7,7 @@
 3. Clique no botão vermelho intitulado "Ativar aplicativo por código" no topo superior direito
 ![image](https://github.com/kdoq/documentacao/assets/1946293/59fd8d4e-aaea-4c65-8ac5-3ac835cd3b94)
 
-4. Infome o código CWLJ-JCCP e clique em continuar
+4. Infome o código  com 8 caracteres que você recebeu e clique em continuar
 
 5. Aparecerá uma janela para você permitir o aplicativo KDoQ Easy. Role a barra de rolagem até aparecer a opção Autorizar em vermelho. Clique nessa opção e anote o código que será exibido
 6. Volte para a sua tela de cadastro no KDoQ Delivery e informe o código recebido na caixa de texto e clique na opção CONECTAR AO IFOOD
